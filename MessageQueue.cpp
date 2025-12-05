@@ -99,7 +99,7 @@ void MessageQueue::sendMessages()
     std::sort(messages.begin(), messages.end(), [](const Message &a, const Message &b){ return a.priority < b.priority; });
 
     // transport URL: set to a test endpoint or keep empty to disable network send
-    const std::string TRANSPORT_URL = "https://your-server.example/receive"; // e.g., "https://httpbin.org/post"
+    const std::string TRANSPORT_URL = "https://httpbin.org/post"; // e.g., "https://httpbin.org/post"
 
     for (const auto &msg : messages) {
         try {
